@@ -1,0 +1,13 @@
+mode,turn,loop,input_items,reasoning_items_sent,input_tokens,cached_tokens,output_tokens,reasoning_tokens,latency_s,tool_calls
+correct,1,1,1,0,602,128,35,0,1.619,list_flagged_invoices
+correct,1,2,4,0,668,512,95,8,1.827,get_invoice;get_invoice
+correct,1,3,10,1,880,640,223,29,1.872,get_fx_rate;get_fx_rate;get_ledger_payment;get_ledger_payment
+correct,1,4,20,2,1258,1024,508,332,3.83,get_vendor_contact;get_vendor_contact
+correct,1,5,26,3,1884,1664,540,0,4.341,FINAL_ANSWER
+correct,2,1,28,3,2454,128,585,128,4.404,FINAL_ANSWER
+broken,1,1,1,0,602,0,36,1,1.015,list_flagged_invoices
+broken,1,2,4,0,673,512,86,8,1.432,get_invoice;get_invoice
+broken,1,3,8,0,870,512,196,9,1.773,get_fx_rate;get_fx_rate;get_ledger_payment;get_ledger_payment
+broken,1,4,16,0,1214,768,254,176,2.668,get_vendor_contact;get_vendor_contact
+broken,1,5,20,0,1412,1024,619,143,4.653,FINAL_ANSWER
+broken,2,1,22,0,1918,1280,229,10,2.727,FINAL_ANSWER
